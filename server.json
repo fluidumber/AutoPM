@@ -6,14 +6,14 @@
     "url": "https://github.com/fluidumber/AutoPM",
     "source": "github"
   },
-  "version": "3.1.0",
+  "version": "4.0.1",
   "websiteUrl": "https://fluidumber.github.io/AutoPM/",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "@fluidumber/autopm",
-      "version": "3.1.0",
+      "identifier": "@productflow/autopm",
+      "version": "4.0.1",
       "transport": {
         "type": "stdio"
       },
